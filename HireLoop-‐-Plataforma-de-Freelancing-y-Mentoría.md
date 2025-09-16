@@ -34,7 +34,7 @@ La plataforma maneja múltiples dominios de negocio incluyendo gestión de usuar
 ## Entregable #1 - Arquitectura MVT
 
 ### Logo del Equipo
-![Logo del equipo](docs/logo/logo.png)
+<img width="1024" height="1024" alt="logo" src="https://github.com/user-attachments/assets/0ebc71f4-7bf4-49d4-90df-26e9e41f655f" />
 
 ### Modelo Verbal Definitivo
 
@@ -87,7 +87,7 @@ La plataforma abarca las siguientes áreas funcionales:
 - **Para la Industria:** Ecosistema que fomenta el crecimiento profesional continuo y la colaboración
 
 ### Diagrama de Clases
-![Diagrama de Clases](docs/HireLoop_Class_Diagram.svg)
+![HireLoop_Class_Diagram](https://github.com/user-attachments/assets/31596624-a1b8-4d6d-9509-4856057d9bce)
 
 El diagrama de clases muestra la arquitectura del dominio de negocio, incluyendo:
 - **Dominio Central:** User como entidad base con relaciones uno-a-uno opcionales hacia FreelancerProfile y ClientProfile
@@ -97,7 +97,7 @@ El diagrama de clases muestra la arquitectura del dominio de negocio, incluyendo
 - **Sistema Unificado de Carrito/Wishlist:** Implementación genérica usando ContentType para máxima extensibilidad
 
 ### Diagrama de Arquitectura MVT
-![Diagrama de Arquitectura MVT](docs/HireLoop_MVT_Architecture.svg)
+![HireLoop_MVT_Architecture](https://github.com/user-attachments/assets/d12ad15e-4645-4fb9-9ddc-00c33b20a8e2)
 
 La arquitectura MVT (Model-View-Template) de Django implementada incluye:
 - **Capa de Presentación:** Views organizadas por aplicación con separación clara de responsabilidades
