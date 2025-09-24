@@ -1,5 +1,5 @@
 ## 1. Logo del Equipo
-<img width="400" height="400" alt="Team (1)" src="https://github.com/user-attachments/assets/62b7c49d-4762-44a9-8acb-c3f49eed5e05" />
+<img width="600" height="400" alt="Team (1)" src="https://github.com/user-attachments/assets/62b7c49d-4762-44a9-8acb-c3f49eed5e05" />
 
 ## 2. Modelo Verbal Definitivo
 
