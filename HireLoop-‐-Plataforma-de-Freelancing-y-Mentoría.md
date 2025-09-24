@@ -1,5 +1,3 @@
-# HireLoop - Wiki Oficial del Proyecto
-
 ## Descripción General
 HireLoop es una plataforma integral de freelancing que conecta clientes y freelancers a través de microservicios, proyectos colaborativos y sesiones de mentoría. El sistema implementa la arquitectura Model-View-Template (MVT) de Django con una separación clara de responsabilidades mediante patrones Repository y Service.
 
