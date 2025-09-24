@@ -42,8 +42,7 @@ El sistema abarca tres áreas principales:
 5. **Seguridad:** Gestión segura de pagos a través de Stripe
 
 ## 3. Diagrama de Clases
-
-![Diagrama de Clases](../img/class_diagram.png)
+![class_diagram](https://github.com/user-attachments/assets/c7ba04b7-acd6-4965-9016-dc2a086c02e6)
 
 El diagrama de clases muestra la estructura del dominio organizadas en los siguientes paquetes:
 
@@ -68,8 +67,7 @@ El diagrama de clases muestra la estructura del dominio organizadas en los sigui
 - `Payment`: Gestión de transacciones con Stripe
 
 ## 4. Diagrama de Arquitectura MVT
-
-![Diagrama de Arquitectura](../img/architecture_diagram.png)
+![architecture_diagram](https://github.com/user-attachments/assets/5a569c20-22b0-48bd-b4fa-d02bf942164f)
 
 ### Descripción de la Arquitectura
 
@@ -117,4 +115,3 @@ El diagrama de clases muestra la estructura del dominio organizadas en los sigui
 - **Repositories:** Abstracción de acceso a datos y consultas complejas
 
 ---
-*Documento académico - Maestría en Ingeniería de Software*
